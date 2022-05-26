@@ -1,4 +1,4 @@
 Welcome to CSBA-Organization
 
-#By-Laws
-#Executive Board
+# By-Laws
+# Executive Board
