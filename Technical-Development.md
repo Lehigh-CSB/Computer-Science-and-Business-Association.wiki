@@ -33,5 +33,3 @@ This is a page dedicated to various resources for CSB students who can use these
 > munity or if you have an idea for a repository, [capture the details here](https://www.google.com/url?q=https://github.us11.list-manage.com/track/click?u%3D9d7ced8c4bbd6c2f238673f0f%26id%3Dab87b105b3%26e%3D25a5b3511a&source=gmail-imap&ust=1652162839000000&usg=AOvVaw37l1z8WSWr6EIPt5PV92ZP) ✨
 >
 > Students selected and contacted by GitHub Education will receive GitHub swag for participating 🛍️ [Submission Form](https://www.google.com/url?q=https://github.us11.list-manage.com/track/click?u%3D9d7ced8c4bbd6c2f238673f0f%26id%3Da2285d4a5a%26e%3D25a5b3511a&source=gmail-imap&ust=1652162839000000&usg=AOvVaw2FqM0ya_-30Gfz-LAgGEth) 
-
-# Meet Your Chair
