@@ -1,1 +1,0 @@
-Welcome to the Computer-Science-and-Business-Association/Resources-Landing-Page!
