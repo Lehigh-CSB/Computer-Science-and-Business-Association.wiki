@@ -15,7 +15,7 @@ This is a page dedicated to various resources for CSB students who can use these
 
    * [CSB Flowchart](https://csb-flowchart.firebaseapp.com/)
 
-   * [Programming Resources](https://csb-flowchart.firebaseapp.com/)
+   * [Programming Resources](https://coursesite.lehigh.edu/mod/page/view.php?id=3489379)
 
    * [Employment and Opportunities](https://coursesite.lehigh.edu/mod/page/view.php?id=3489373)
 
