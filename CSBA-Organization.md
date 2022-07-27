@@ -1,7 +1,7 @@
 Welcome to the CSBA Board Page!
 
 # CSBA Constitution
-> # Computer Science & Business Association Organizational Constitution
+> # Computer Science & Business Association <br> Organizational Constitution
 > ## Article 1. Name of Organization 
 > _**1.1.**_ &nbsp; The name of the Organization shall be the Computer Science & Business Association.
 > ## Article 2. Mission and Philosophy
