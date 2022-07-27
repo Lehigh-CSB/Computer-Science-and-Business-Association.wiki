@@ -3,31 +3,31 @@ This is a page dedicated to various resources for CSB students who can use these
 
 # Resources
 ## 1. Lehigh Resources
-   [- Success in CS](https://coursesite.lehigh.edu/course/view.php?id=195548)
+   * [Success in CS](https://coursesite.lehigh.edu/course/view.php?id=195548)
 
-   [- Center for Career and Professional Development](https://careercenter.lehigh.edu/)
+   * [Center for Career and Professional Development](https://careercenter.lehigh.edu/)
 
-   [- On Campus Resources for CS Students](https://coursesite.lehigh.edu/mod/page/view.php?id=3489370)
+   * [On Campus Resources for CS Students](https://coursesite.lehigh.edu/mod/page/view.php?id=3489370)
 
-   [- Course Planner](https://www.coursicle.com/lehigh/)
+   * [Course Planner](https://www.coursicle.com/lehigh/)
 
 ## 2. CSB Resources
-   [- CSB Lehigh Page](https://csb.lehigh.edu/)
+   * [CSB Lehigh Page](https://csb.lehigh.edu/)
 
-   [- CSB Flowchart](https://csb-flowchart.firebaseapp.com/)
+   * [CSB Flowchart](https://csb-flowchart.firebaseapp.com/)
 
 ## 3. GitHub Resources
-   [- Getting Started with Github](https://docs.github.com/en/get-started)
+   * [Getting Started with Github](https://docs.github.com/en/get-started)
 
-   [- Hello World](https://docs.github.com/en/get-started/quickstart/hello-world)
+   * [Hello World](https://docs.github.com/en/get-started/quickstart/hello-world)
 
-   [- How to set up Git](https://docs.github.com/en/get-started/quickstart/set-up-git)
+   * [How to set up Git](https://docs.github.com/en/get-started/quickstart/set-up-git)
 
-   [- Fork a repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
+   * [Fork a repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
 
-   [- Github Cheat Sheets](https://training.github.com/)
+   * [Github Cheat Sheets](https://training.github.com/)
 
-   [- Campus Experts Website](https://education.github.com/experts)
+   * [Campus Experts Website](https://education.github.com/experts)
 
 > ## Welcome our new Campus Experts 🚩
 > ------------------------------------------------------------
