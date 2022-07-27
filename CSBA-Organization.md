@@ -1,6 +1,7 @@
-Welcome to CSBA-Organization
+Welcome to the CSBA Board Page!
 
 # By-Laws
+
 # Executive Board
 * [Adrian Ross](https://github.com/adrianmross) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; President &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; amr424@lehigh.edu
 * [Alibek Kaliyev](https://github.com/abekek) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Vice President &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; abk224@lehigh.edu
