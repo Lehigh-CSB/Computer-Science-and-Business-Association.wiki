@@ -1,15 +1,24 @@
-Welcome to the Computer-Science-and-Business-Association/Technical-Development!
+Welcome to the Technical Development Page!
+This is a page dedicated to various resources for CSB students who can use these at their convenience.
 
 # Resources
-This is a page dedicated to various resources for CSB students who can use these at their convenience. (WIP)
-
 ## 1. Lehigh Resources
    [Success in CS](https://coursesite.lehigh.edu/course/view.php?id=195548)
+   [Center for Career and Professional Development](https://careercenter.lehigh.edu/)
+   [On Campus Resources for CS Students](https://coursesite.lehigh.edu/mod/page/view.php?id=3489370)
+   [Course Planner](https://www.coursicle.com/lehigh/)
 
 ## 2. CSB Resources
+   [CSB Lehigh Page](https://csb.lehigh.edu/)
    [CSB Flowchart](https://csb-flowchart.firebaseapp.com/)
 
 ## 3. GitHub Resources
+   [Getting Started with Github](https://docs.github.com/en/get-started)
+   [Hello World](https://docs.github.com/en/get-started/quickstart/hello-world)
+   [How to set up Git](https://docs.github.com/en/get-started/quickstart/set-up-git)
+   [Fork a repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
+   [Github Cheat Sheets](https://training.github.com/)
+   [Campus Experts Website](https://education.github.com/experts)
 > ## Welcome our new Campus Experts 🚩
 > ------------------------------------------------------------
 > 📣 Welcome our new 65 Campus Experts, from 28 different countries. Very soon, you will see those faces across the globe leading in-person and online conferences, meetups, and hackathons, and maintaining open source projects - as many of them were already doing 🌎.
