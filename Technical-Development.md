@@ -34,7 +34,7 @@ This is a page dedicated to various resources for CSB students who can use these
 
    * [Campus Experts Website](https://education.github.com/experts)
 
-> ## Welcome our new Campus Experts 🚩
+> # Welcome our new Campus Experts 🚩
 > ------------------------------------------------------------
 > 📣 Welcome our new 65 Campus Experts, from 28 different countries. Very soon, you will see those faces across the globe leading in-person and online conferences, meetups, and hackathons, and maintaining open source projects - as many of them were already doing 🌎.
 > 
@@ -42,7 +42,7 @@ This is a page dedicated to various resources for CSB students who can use these
 > 
 > The next round of applications will open in August, so keep an eye on our [Twitter](https://www.google.com/url?q=https://github.us11.list-manage.com/track/click?u%3D9d7ced8c4bbd6c2f238673f0f%26id%3Db8af5125a4%26e%3D25a5b3511a&source=gmail-imap&ust=1652162839000000&usg=AOvVaw3oHqlqUvpofZ03kTtnmoI-) and don't miss the chance to apply to the Campus Experts Program 👀.  [Learn more about it here](https://www.google.com/url?q=https://github.us11.list-manage.com/track/click?u%3D9d7ced8c4bbd6c2f238673f0f%26id%3D4bd6dc5564%26e%3D25a5b3511a&source=gmail-imap&ust=1652162839000000&usg=AOvVaw0Tv25NYmWs9LFqEPoexZ04)
 > 
-> ## Student repositories wanted 📣
+> # Student repositories wanted 📣
 > ------------------------------------------------------------
 > GitHub Education wants to make it easier for students to get their start in the open-source community. We are looking for students 👀 interested in creating repositories to teach other students new skills or develop an open-source project with peers. These repositories will live on GitHub, but are also exclusively showcased to the student community on GitHub Global Campus 🤩
 >
