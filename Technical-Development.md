@@ -1,7 +1,6 @@
-Welcome to the Technical Development Page!
-This is a page dedicated to various resources for CSB students who can use these at their convenience.
+# Welcome to the Technical Development Page!
+This is a page dedicated to various resources for CSB students who can use these at their convenience. (WIP)
 
-# Resources
 ## 1. Lehigh Resources
    * [Success in CS](https://coursesite.lehigh.edu/course/view.php?id=195548)
 
@@ -16,6 +15,10 @@ This is a page dedicated to various resources for CSB students who can use these
 
    * [CSB Flowchart](https://csb-flowchart.firebaseapp.com/)
 
+   * [Programming Resources](https://csb-flowchart.firebaseapp.com/)
+
+   * [Employment and Opportunities](https://coursesite.lehigh.edu/mod/page/view.php?id=3489373)
+
 ## 3. GitHub Resources
    * [Getting Started with Github](https://docs.github.com/en/get-started)
 
@@ -26,6 +29,8 @@ This is a page dedicated to various resources for CSB students who can use these
    * [Fork a repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
 
    * [Github Cheat Sheets](https://training.github.com/)
+
+   * [Full Github/Git Resource Guide](https://docs.google.com/document/d/1VSWzwCy4iNBupFu7wm-GiWoLzHB91bT6wp5c_dRssC0/edit?usp=sharing)
 
    * [Campus Experts Website](https://education.github.com/experts)
 
