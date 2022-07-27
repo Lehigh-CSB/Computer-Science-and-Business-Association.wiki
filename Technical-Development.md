@@ -4,8 +4,11 @@ This is a page dedicated to various resources for CSB students who can use these
 # Resources
 ## 1. Lehigh Resources
    [Success in CS](https://coursesite.lehigh.edu/course/view.php?id=195548)
+
    [Center for Career and Professional Development](https://careercenter.lehigh.edu/)
+
    [On Campus Resources for CS Students](https://coursesite.lehigh.edu/mod/page/view.php?id=3489370)
+
    [Course Planner](https://www.coursicle.com/lehigh/)
 
 ## 2. CSB Resources
