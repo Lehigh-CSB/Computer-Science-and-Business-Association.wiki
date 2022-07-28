@@ -18,6 +18,8 @@ This is a page dedicated to various resources for CSB students who can use these
    * [Programming Resources](https://coursesite.lehigh.edu/mod/page/view.php?id=3489379)
 
    * [Employment and Opportunities](https://coursesite.lehigh.edu/mod/page/view.php?id=3489373)
+   
+   * [Cybersecurity Guide from Cybersecurity.org](https://cybersecurityguide.org/resources/job-interview-prep/)
 
 ## 3. GitHub Resources
    * [Getting Started with Github](https://docs.github.com/en/get-started)
