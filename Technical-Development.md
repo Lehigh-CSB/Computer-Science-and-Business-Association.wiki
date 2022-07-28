@@ -13,6 +13,8 @@ This is a page dedicated to various resources for CSB students who can use these
 ## 2. CSB Resources
    * [CSB Lehigh Page](https://csb.lehigh.edu/)
 
+   * [CSB Main Resources Page](https://csb.lehigh.edu/resources)
+
    * [CSB Flowchart](https://csb-flowchart.firebaseapp.com/)
 
    * [Programming Resources](https://coursesite.lehigh.edu/mod/page/view.php?id=3489379)
