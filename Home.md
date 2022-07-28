@@ -9,4 +9,6 @@ GitHub is a useful programming resource used for code sharing, project managemen
 ## Learning GitHub
 There are plenty of resources online that explain how to use GitHub and Git. To view some of these resources, please check our [Technical Development page.](https://github.com/Lehigh-CSB/Computer-Science-and-Business-Association/wiki/Technical-Development#3-github-resources)
 
+For a more in-depth overview of Github and using Git, please refer to this [document](https://docs.google.com/document/d/1VSWzwCy4iNBupFu7wm-GiWoLzHB91bT6wp5c_dRssC0/edit) made by the CS department.
+
 ## Introduction to Markdown
