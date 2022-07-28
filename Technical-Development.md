@@ -21,6 +21,10 @@ This is a page dedicated to various resources for CSB students who can use these
    
    * [Cybersecurity Guide from Cybersecurity.org](https://cybersecurityguide.org/resources/job-interview-prep/)
 
+   * [LeetCode](https://leetcode.com/)
+
+   * [Codecademy](https://www.codecademy.com/)
+
 ## 3. GitHub Resources
    * [Getting Started with Github](https://docs.github.com/en/get-started)
 
