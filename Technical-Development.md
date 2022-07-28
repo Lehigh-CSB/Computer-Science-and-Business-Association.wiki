@@ -11,8 +11,6 @@ This is a page dedicated to various resources for CSB students who can use these
    * [Course Planner](https://www.coursicle.com/lehigh/)
 
 ## 2. CSB Resources
-   * [CSB Lehigh Page](https://csb.lehigh.edu/)
-
    * [CSB Main Resources Page](https://csb.lehigh.edu/resources)
 
    * [CSB Flowchart](https://csb-flowchart.firebaseapp.com/)
