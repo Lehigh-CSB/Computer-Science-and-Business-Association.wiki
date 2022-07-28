@@ -43,8 +43,25 @@ Welcome to the CSBA Board Page!
 > _**4.26.**_ &nbsp; The Technical Development Chair shall be responsible for all liaisonship between the organization and other professional organizations associated with Lehigh, such as clubs, offices, or any other non-social student groups. Additionally, the officer is responsible for fostering technical skill development for all Computer Science & Business Students. This includes, but is not limited to: Organizing professional career workshops, skills trainings, and any other professional development events with other Lehigh organizations, maintaining positive relationships with Lehigh organization leaders, connecting students with on-campus partnerships for projects, managing all programming resources and serving as a mentor for technical skill development. <br>
 > **_4.27._** &nbsp; In the event of a tie, when no candidate receives a plurality of the vote, an ad hoc subcommittee will be formed of 7 members consisting of newly elected officers, who will then be charged to make the tie-breaking decision. No candidate involved in the tie may be part of the subcommittee. The subcommittee members shall be chosen by the previous president to ensure there are only 7 members on the subcommittee, even if there are more than 7 newly elected officers. If the subcommittee cannot be completely filled with newly elected officers, then previous officers not including the previous president shall be added to the subcommittee. If one of the candidates is tied for one position but has been elected to another position, then that candidate will still be eligible for their tied position but must forfeit their current position title if elected from the said tie. <be>
 > ## Article 5. Quorum and Meetings
-> 5.1 &nbsp;
->
+> _**5.1.**_ &nbsp; A quorum shall exist at any Meeting of the Membership where at least fifty percent (50%) of the Executive Board Members are in attendance.<br>
+> _**5.2.**_ &nbsp; Actions requiring a vote may only take place when a quorum is present. The Secretary shall record the votes and announce the outcome. They shall also maintain records related to the vote including procedures for voting and the vote count. <br>
+> _**5.3.**_ &nbsp; General Meetings of the Organization shall be held at least four times per semester at such time and place to be determined by the President. <br>
+> _**5.4.**_ &nbsp; A Special Meeting of the Membership shall be called upon written request to the President of at least twenty-five percent (25%) of the Members. <br>
+> _**5.5.**_ &nbsp; All Members shall be notified via digital message of any Meeting and the nature of the business to be transacted there at least one hour before such Meeting. No Meeting shall be called with the intent to exclude any one Member or any portion of the Membership.
+> _**5.6.**_ &nbsp; The Executive Committee of the Organization shall meet at least once before any Meeting of the Membership at such time and place to be determined by the President. At such Meetings of the Executive Committee a quorum shall be deemed to be the attendance of any three (3) members of the Executive Committee. The President shall preside over this meeting. The Vice-President shall preside over the meeting when the President is unable to attend the meeting. <br>
+> ## Article 6. Voting
+> _**6.1.**_ &nbsp; Each Member shall have one (1) vote. <br>
+> _**6.2.**_ &nbsp; There shall be no absentee or proxy voting with respect to any matter. <br>
+> _**6.3.**_ &nbsp; All motions require an affirmative vote of a simple majority of the Membership to be effective. <br>
+> ## Article 7. Miscellaneous
+> _**7.1.**_ &nbsp; This Constitution may be amended or repealed by a two-thirds (2/3) majority vote of the Members of the Executive Board. <br>
+> _**7.2.**_ &nbsp; Any amendment to this Constitution shall be attached hereto and made a part hereof for all purposes. <br>
+> _**7.3.**_ &nbsp; This Constitution and any amendments and changes hereto shall be filed by the club with the Office of Student Engagement. Historical copies of the Constitution shall be kept in the Computer Science & Business Association Google Drive. <br>
+> _**7.4.**_ &nbsp; The Constitution on file in the Office of Student Engagement shall be the official Constitution of the organization. <br>
+> ## Article 8. Revisions and Amendments
+> _**8.1.**_ &nbsp; Version 0 of the Constitution was accepted in its totality at the General Meeting of October 10th, 2019. <br>
+> _**8.2.**_ &nbsp; Version 1 of the Constitution was passed, adding changes in Article 4, changing amendment 4.1, and adding amendments 4.26 and 4.27 to the constitution. <br>
+
 
 # Executive Board
 * [Adrian Ross](https://github.com/adrianmross) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; President &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; amr424@lehigh.edu
