@@ -72,4 +72,5 @@
 * [Juhi Grover](https://github.com/juhigrover) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Alumni Relations &nbsp;&nbsp;&nbsp; jug225@lehigh.edu
 * [Evan Jenkins](https://github.com/EvanJenkins27) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Social Coord. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; eaj224@lehigh.edu
 ## Resources
-- [Student Affairs](https://studentaffairs.lehigh.edu/content/student-clubs-and-organizations)
+* [Student Affairs](https://studentaffairs.lehigh.edu/content/student-clubs-and-organizations)
+* [CSBA Board Page and Archive](https://csb.lehigh.edu/board-members)
