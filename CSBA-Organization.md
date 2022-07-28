@@ -1,5 +1,3 @@
-Welcome to the CSBA Board Page!
-
 # CSBA Constitution
 > # Computer Science & Business Association <br> Organizational Constitution
 > ## Article 1. Name of Organization 
