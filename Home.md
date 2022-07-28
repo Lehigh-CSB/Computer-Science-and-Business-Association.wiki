@@ -12,3 +12,6 @@ There are plenty of resources online that explain how to use GitHub and Git. To 
 For a more in-depth overview of Github and using Git, please refer to this [document](https://docs.google.com/document/d/1VSWzwCy4iNBupFu7wm-GiWoLzHB91bT6wp5c_dRssC0/edit) made by the CS department.
 
 ## Introduction to Markdown
+Markdown is a markup language that anyone can easily use. The language is used for organizing plaintext documents by adding different formatting elements and objects. In fact, Markdown was used for the formatting of this page and others!
+
+Here is a [quick overview](https://www.markdownguide.org/getting-started/) of Markdown and [resources](https://www.markdownguide.org/getting-started/#additional-resources) for learning Markdown.
