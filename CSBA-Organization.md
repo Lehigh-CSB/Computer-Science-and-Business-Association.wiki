@@ -1,3 +1,7 @@
+# Welcome to the CSBA Board Page!
+
+Below you can find our constitution and by-laws, current board members, and additional resources.
+
 # CSBA Constitution
 > # Computer Science & Business Association <br> Organizational Constitution
 > ## Article 1. Name of Organization 
@@ -71,6 +75,6 @@
 * [Max Colen](https://github.com/Mlepic1114) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Technical Dev. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; mrc324@lehigh.edu
 * [Juhi Grover](https://github.com/juhigrover) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Alumni Relations &nbsp;&nbsp;&nbsp; jug225@lehigh.edu
 * [Evan Jenkins](https://github.com/EvanJenkins27) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Social Coord. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; eaj224@lehigh.edu
-## Resources
+# Resources
 * [Student Affairs](https://studentaffairs.lehigh.edu/content/student-clubs-and-organizations)
 * [CSBA Board Page and Archive](https://csb.lehigh.edu/board-members)
