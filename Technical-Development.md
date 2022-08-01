@@ -1,10 +1,8 @@
 # Welcome to the Technical Development Page!
-This is a page dedicated to various resources for CSB students who can use these at their convenience. (WIP)
+This is a page dedicated to various technical resources for CSB students who can use these at their convenience. (WIP)
 
 ## 1. Lehigh Resources
    * [Success in CS](https://coursesite.lehigh.edu/course/view.php?id=195548)
-
-   * [Center for Career and Professional Development](https://careercenter.lehigh.edu/)
 
    * [On Campus Resources for CS Students](https://coursesite.lehigh.edu/mod/page/view.php?id=3489370)
 
