@@ -14,8 +14,6 @@ This is a page dedicated to various technical resources for CSB students who can
    * [CSB Flowchart](https://csb-flowchart.firebaseapp.com/)
 
    * [Programming Resources](https://coursesite.lehigh.edu/mod/page/view.php?id=3489379)
-
-   * [Employment and Opportunities](https://coursesite.lehigh.edu/mod/page/view.php?id=3489373)
    
    * [Cybersecurity Guide from Cybersecurity.org](https://cybersecurityguide.org/resources/job-interview-prep/)
 
