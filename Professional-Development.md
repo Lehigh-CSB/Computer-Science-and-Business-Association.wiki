@@ -10,3 +10,7 @@ This is a page dedicated to various professional development resources for CSB s
 
 ## 2. CSB Resources
  * [CSB LinkedIn Page](https://www.linkedin.com/groups/4481359/)
+
+## 3. Opportunities
+ * [Startup Company Opportunities](https://www.workatastartup.com/internships)
+ 
