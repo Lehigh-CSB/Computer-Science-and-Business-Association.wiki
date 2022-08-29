@@ -1,5 +1,5 @@
 # Welcome to the Professional Development Page!
-This is a page dedicated to various professional development resources for CSB students who can use these at their convenience. (WIP)
+This is a page dedicated to various professional development resources for CSB students who can use these at their convenience.
 
 ## 1. Lehigh Resources
  * [Center for Career and Professional Development](https://careercenter.lehigh.edu/)
